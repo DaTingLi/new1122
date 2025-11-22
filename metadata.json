@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Context Visualizer",
+  "description": "An interactive educational dashboard to visualize how LLM prompts, contexts, and external tools (SQL) interact, featuring a live movie database simulation.",
+  "requestFramePermissions": []
+}
